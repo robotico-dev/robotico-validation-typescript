@@ -106,6 +106,15 @@ describe("mergeInvalid", () => {
     expect(isInvalid(r) && r.issues.length).toBe(1);
   });
 
+  it("merges issues when first valid and second invalid", () => {
+    const r = mergeInvalid(
+      validOf(1),
+      invalidOf(createValidationIssue("b", "e2")),
+      (a: number, b: number) => a + b
+    );
+    expect(isInvalid(r) && r.issues.length).toBe(1);
+  });
+
   it("merges both invalid", () => {
     const r = mergeInvalid(
       invalidOf(createValidationIssue("a", "e1")),
