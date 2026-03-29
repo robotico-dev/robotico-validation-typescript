@@ -1,0 +1,11 @@
+= @robotico-dev/validation — design
+
+== Model
+
+* `ValidationResult<T>` — discriminated valid / invalid with `ValidationIssue` list.
+* `Rule<T>` / `AsyncRule<T>` — composable predicates returning issues or `null`.
+* Bridge to commands: `invalidIssuesToResultVoid` maps issues to `@robotico-dev/result` `ResultVoid` for use with `Robotico.Mediator`-style pipelines.
+
+== Quality bar
+
+link:../../docs/adr/0001-quality-bar.md[ADR 0001]: strict TS, Vitest + coverage gates, Typedoc, fast-check where appropriate.
