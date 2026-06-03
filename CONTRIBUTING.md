@@ -1,9 +1,13 @@
 # Contributing
 
-## One type per file
+## Versioning
 
-Under `src/`, each file defines at most one exported `type`, `interface`, `class`, or `enum`. Composed API surface uses separate modules (`Valid`, `Invalid`, `ValidationResult`, `Rule`, `AsyncRule`, …).
+Semantic Versioning — update `CHANGELOG.md` for every release.
 
-Barrel `index.ts` re-exports only; tests may define multiple fixture types.
+**Woodpecker (Brokkr → dvalin):** bump `"version"` in `package.json` only, merge to `main` on `https://brokkr.robotico.dev/robotico/robotico-validation-typescript`. CI on `https://dvalin.robotico.dev` creates tag `v{version}` and copies the pack tarball to Verdaccio metal (`/var/lib/robotico/robotico-registry/npm/`), served at `https://download.robotico.dev/npm/`. Do not push release tags manually.
 
-See `docs/adr/0001-one-type-per-file.md`.
+**dvalin secret:** `gitea_token` (Brokkr push for tags). Register the repo on dvalin once via `scripts/activate-woodpecker-dvalin.sh`.
+
+## Local verify
+
+`npm run verify` (lint, format, build, coverage, docs as configured in `package.json`).

@@ -1,5 +1,5 @@
 /**
- * @robotico-dev/validation — composable validation results and rules.
+ * @robotico/validation-typescript — composable validation results and rules.
  *
  * @packageDocumentation
  */

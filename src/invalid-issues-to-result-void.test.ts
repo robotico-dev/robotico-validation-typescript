@@ -1,4 +1,4 @@
-import { isError, isSuccess, type ValidationError } from "@robotico-dev/result";
+import { isError, isSuccess, type ValidationError } from "@robotico/result-typescript";
 import { describe, expect, it } from "vitest";
 
 import { createValidationIssue } from "./create-validation-issue.js";

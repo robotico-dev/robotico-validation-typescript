@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { isError, isSuccess } from "@robotico-dev/result";
+import { isError, isSuccess } from "@robotico/result-typescript";
 import { createValidationIssue } from "./create-validation-issue.js";
 import { invalidOf } from "./invalid-of.js";
 import { validOf } from "./valid-of.js";

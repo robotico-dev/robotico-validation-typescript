@@ -1,10 +1,10 @@
-= @robotico-dev/validation — design
+= @robotico/validation-typescript — design
 
 == Model
 
 * `ValidationResult<T>` — discriminated valid / invalid with `ValidationIssue` list.
 * `Rule<T>` / `AsyncRule<T>` — composable predicates returning issues or `null`.
-* Bridge to commands: `invalidIssuesToResultVoid` maps issues to `@robotico-dev/result` `ResultVoid` for use with `Robotico.Mediator`-style pipelines.
+* Bridge to commands: `invalidIssuesToResultVoid` maps issues to `@robotico/result-typescript` `ResultVoid` for use with `Robotico.Mediator`-style pipelines.
 
 == Quality bar
 

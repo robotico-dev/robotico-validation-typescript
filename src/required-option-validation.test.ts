@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { none, some } from "@robotico-dev/option";
+import { none, some } from "@robotico/option-typescript";
 import { isInvalid } from "./is-invalid.js";
 import { isValid } from "./is-valid.js";
 import { requiredOptionValidation } from "./required-option-validation.js";

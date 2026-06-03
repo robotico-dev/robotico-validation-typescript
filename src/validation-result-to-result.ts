@@ -1,10 +1,10 @@
-import type { Result } from "@robotico-dev/result";
-import { createValidationError, errorOf, successOf } from "@robotico-dev/result";
+import type { Result } from "@robotico/result-typescript";
+import { createValidationError, errorOf, successOf } from "@robotico/result-typescript";
 import type { ValidationResult } from "./validation-result.js";
 import { validationIssuesToFieldErrors } from "./validation-issues-to-field-errors.js";
 
 /**
- * Maps a {@link ValidationResult} into `Result<T>` for composition with `@robotico-dev/result`.
+ * Maps a {@link ValidationResult} into `Result<T>` for composition with `@robotico/result-typescript`.
  */
 export function validationResultToResult<T>(
   vr: ValidationResult<T>

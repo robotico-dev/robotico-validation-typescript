@@ -1,6 +1,6 @@
 import { describe, expect, expectTypeOf, it } from "vitest";
-import { none, some } from "@robotico-dev/option";
-import type { Result } from "@robotico-dev/result";
+import { none, some } from "@robotico/option-typescript";
+import type { Result } from "@robotico/result-typescript";
 import type { Invalid } from "./invalid.js";
 import type { Valid } from "./valid.js";
 import type { ValidationResult } from "./validation-result.js";
